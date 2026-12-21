@@ -2,7 +2,7 @@
 
 ### Aspiring Data Engineer | IT Graduate
 
-I'm an IT graduate from **Tshwane University of Technology (TUT)**, holding a National Diploma in Information Technology (Networks and Security).
+I'm an IT graduate from **Tshwane University of Technology (TUT)**, holding a Diploma in Information Technology (Networks and Security).
 
 I'm passionate about technology, data and continuous learning. I'm currently developing my skills in Python, SQL and Data Engineering through practical projects and hands-on learning.
 
